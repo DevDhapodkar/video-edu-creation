@@ -64,3 +64,4 @@ Step 63: Refining engine component 63
 Step 64: Refining engine component 64
 Step 65: Refining engine component 65
 Step 66: Refining engine component 66
+Step 67: Refining engine component 67
