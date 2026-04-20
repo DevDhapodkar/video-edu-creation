@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+moviepy
+edge-tts
+google-generativeai
+requests
+python-dotenv
+pillow
+aiofiles
+aiohttp
