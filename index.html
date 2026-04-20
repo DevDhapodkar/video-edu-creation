@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aether Video Studio | AI-Powered Pro Videos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at top left, #1a1a2e, #16213e, #0f3460);
+            min-height: 100vh;
+            color: #e2e8f0;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #6366f1, #a855f7);
+            transition: all 0.3s ease;
+        }
+        .btn-gradient:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 20px rgba(168, 85, 247, 0.4);
+        }
+        .loader {
+            border: 3px solid rgba(255, 255, 255, 0.1);
+            border-top: 3px solid #a855f7;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center p-6">
+    <div class="max-w-2xl w-full">
+        <header class="text-center mb-12">
+            <h1 class="text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-purple-400 mb-2">
+                Aether Video Studio
+            </h1>
+            <p class="text-gray-400 text-lg">Create professional educational videos in seconds.</p>
+        </header>
+
+        <div class="glass rounded-3xl p-8 mb-8">
+            <div class="space-y-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">What is your video about?</label>
+                    <input type="text" id="topic" placeholder="e.g. How Black Holes are formed" 
+                           class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-purple-500 transition">
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-400 mb-2">Genre</label>
+                        <select id="genre" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-purple-500 transition">
+                            <option value="educational">Educational</option>
+                            <option value="story">Story</option>
+                            <option value="documentary">Documentary</option>
+                            <option value="sci-fi">Sci-Fi</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-400 mb-2">Orientation</label>
+                        <select id="orientation" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-purple-500 transition">
+                            <option value="portrait">Portrait (Reels/Shorts)</option>
+                            <option value="landscape">Landscape (YouTube)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">Duration (seconds)</label>
+                    <input type="number" id="duration" value="30" max="60" min="10"
+                           class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-purple-500 transition">
+                </div>
+
+                <button id="generateBtn" onclick="generateVideo()" 
+                        class="w-full btn-gradient py-4 rounded-xl font-bold text-lg flex items-center justify-center space-x-2">
+                    <span>Generate Video</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="statusContainer" class="hidden glass rounded-3xl p-8 text-center animate-fade-in">
+            <div id="loadingState" class="flex flex-col items-center space-y-4">
+                <div class="loader"></div>
+                <p id="statusText" class="text-indigo-300 font-medium">Initializing AI Engines...</p>
+                <p class="text-sm text-gray-500">This may take 1-2 minutes depending on length.</p>
+            </div>
+            <div id="successState" class="hidden space-y-6">
+                <div class="text-green-400 text-5xl mb-4">✓</div>
+                <h2 class="text-2xl font-bold">Video Ready!</h2>
+                <a id="downloadLink" href="#" download class="block w-full bg-white/10 hover:bg-white/20 py-4 rounded-xl font-semibold transition">
+                    Download Final Video
+                </a>
+                <button onclick="reset()" class="text-sm text-gray-500 hover:text-white transition">Create Another</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let pollingInterval;
+
+        async function generateVideo() {
+            const topic = document.getElementById('topic').value;
+            if (!topic) return alert('Please enter a topic');
+
+            const btn = document.getElementById('generateBtn');
+            const statusContainer = document.getElementById('statusContainer');
+            
+            btn.disabled = true;
+            btn.classList.add('opacity-50');
+            statusContainer.classList.remove('hidden');
+            
+            try {
+                const response = await fetch('http://localhost:8000/generate', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        topic,
+                        genre: document.getElementById('genre').value,
+                        duration: parseInt(document.getElementById('duration').value),
+                        orientation: document.getElementById('orientation').value
+                    })
+                });
+
+                const data = await response.json();
+                pollStatus(data.task_id);
+            } catch (err) {
+                alert('Error connecting to server');
+                reset();
+            }
+        }
+
+        function pollStatus(taskId) {
+            pollingInterval = setInterval(async () => {
+                const response = await fetch(`http://localhost:8000/status/${taskId}`);
+                const data = await response.json();
+
+                if (data.status === 'completed') {
+                    clearInterval(pollingInterval);
+                    showSuccess(taskId);
+                } else if (data.status === 'failed') {
+                    clearInterval(pollingInterval);
+                    alert('Generation failed: ' + data.error);
+                    reset();
+                }
+            }, 3000);
+        }
+
+        function showSuccess(taskId) {
+            document.getElementById('loadingState').classList.add('hidden');
+            document.getElementById('successState').classList.remove('hidden');
+            document.getElementById('downloadLink').href = `http://localhost:8000/download/${taskId}`;
+        }
+
+        function reset() {
+            clearInterval(pollingInterval);
+            document.getElementById('statusContainer').classList.add('hidden');
+            document.getElementById('loadingState').classList.remove('hidden');
+            document.getElementById('successState').classList.add('hidden');
+            document.getElementById('generateBtn').disabled = false;
+            document.getElementById('generateBtn').classList.remove('opacity-50');
+        }
+    </script>
+</body>
+</html>
