@@ -79,3 +79,4 @@ Step 78: Refining engine component 78
 Step 79: Refining engine component 79
 Step 80: Refining engine component 80
 Step 81: Refining engine component 81
+Step 82: Refining engine component 82
