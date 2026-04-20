@@ -32,20 +32,27 @@ orchestrator = VideoOrchestrator(os.getenv("GEMINI_API_KEY"))
 
 @app.post("/generate")
 async def generate_video(request: VideoRequest, background_tasks: BackgroundTasks):
+    print(f"Received request for topic: {request.topic}")
     task_id = str(uuid.uuid4())
     tasks[task_id] = {"status": "processing", "progress": 0}
     
     async def process():
         try:
+            def update_task_progress(msg):
+                tasks[task_id]["progress_msg"] = msg
+
             output_path = await orchestrator.create_video(
                 request.topic, 
                 request.genre, 
                 request.duration, 
                 request.orientation,
-                task_id
+                task_id,
+                update_task_progress
             )
             tasks[task_id] = {"status": "completed", "path": output_path}
         except Exception as e:
+            import traceback
+            traceback.print_exc()
             print(f"Error processing video: {e}")
             tasks[task_id] = {"status": "failed", "error": str(e)}
 

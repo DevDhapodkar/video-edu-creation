@@ -146,13 +146,22 @@
                 const response = await fetch(`http://localhost:8000/status/${taskId}`);
                 const data = await response.json();
 
+                if (data.progress_msg) {
+                    document.getElementById('statusText').innerText = data.progress_msg;
+                }
+
                 if (data.status === 'completed') {
                     clearInterval(pollingInterval);
                     showSuccess(taskId);
                 } else if (data.status === 'failed') {
                     clearInterval(pollingInterval);
-                    alert('Generation failed: ' + data.error);
-                    reset();
+                    const errorMsg = data.error || 'Unknown error';
+                    alert('Generation failed: ' + errorMsg);
+                    document.getElementById('statusText').innerText = 'Error: ' + errorMsg;
+                    document.getElementById('statusText').classList.add('text-red-400');
+                    document.getElementById('loadingState').querySelector('.loader').classList.add('hidden');
+                    btn.disabled = false;
+                    btn.classList.remove('opacity-50');
                 }
             }, 3000);
         }
