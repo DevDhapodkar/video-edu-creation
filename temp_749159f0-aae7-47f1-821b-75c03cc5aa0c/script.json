@@ -1,0 +1,60 @@
+{
+    "title": "DevOps: The Tech Revolution",
+    "scenes": [
+        {
+            "text": "In the digital frontier, a new force emerges to bridge the gap between creation and execution.",
+            "slide_title": "DEVOPS DEFINED",
+            "bullet_points": [
+                "Cultural Transformation",
+                "Unified Collaboration",
+                "Streamlined Delivery"
+            ],
+            "mood": "Modern Tech",
+            "duration": 6
+        },
+        {
+            "text": "Imagine developers and IT operations uniting their powers to build software that never sleeps.",
+            "slide_title": "POWERFUL SYNERGY",
+            "bullet_points": [
+                "Shared Responsibility",
+                "Cross-Functional Teams",
+                "Enhanced Agility"
+            ],
+            "mood": "Deep Space",
+            "duration": 6
+        },
+        {
+            "text": "Behold the infinite loop! Automation fuels a cycle where code is always tested and battle-ready.",
+            "slide_title": "INFINITE LIFECYCLE",
+            "bullet_points": [
+                "Continuous Integration",
+                "Automated Testing",
+                "Rapid Deployment"
+            ],
+            "mood": "Ocean Blue",
+            "duration": 6
+        },
+        {
+            "text": "Speed meets stability. This isn't just a workflow; it's a high-octane revolution in performance.",
+            "slide_title": "CORE BENEFITS",
+            "bullet_points": [
+                "Extreme Reliability",
+                "Scalable Systems",
+                "Faster Recovery"
+            ],
+            "mood": "Sunset Orange",
+            "duration": 6
+        },
+        {
+            "text": "Master the cycle, eliminate the friction, and lead the next era of global innovation. This is DevOps.",
+            "slide_title": "EVOLVE NOW",
+            "bullet_points": [
+                "Continuous Learning",
+                "Team Autonomy",
+                "Limitless Growth"
+            ],
+            "mood": "Nature Green",
+            "duration": 6
+        }
+    ]
+}

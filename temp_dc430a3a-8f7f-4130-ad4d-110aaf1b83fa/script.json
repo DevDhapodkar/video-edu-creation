@@ -1,0 +1,66 @@
+{
+    "title": "Mastering OOP: The Secret to Professional Code!",
+    "description": "Unlock the power of Object-Oriented Programming in just 30 seconds! This high-impact guide breaks down the core pillars of OOP including Classes, Encapsulation, Inheritance, and Polymorphism. Whether you are a beginner or a pro, these concepts are the backbone of modern software engineering. Learn how to write cleaner, more scalable code today. #OOP #Programming #CodingTutorial #SoftwareEngineering #TechEducation",
+    "tags": [
+        "OOP concepts",
+        "Object Oriented Programming",
+        "coding for beginners",
+        "software architecture",
+        "encapsulation",
+        "inheritance",
+        "polymorphism",
+        "motion graphics",
+        "educational"
+    ],
+    "thumbnail_prompt": "A high-tech digital workspace featuring glowing 3D translucent blue geometric shapes and cascading lines of golden code, cinematic lighting, ultra-modern tech aesthetic, 8k resolution.",
+    "scenes": [
+        {
+            "text": "Object-Oriented Programming transforms logic into reality. Think of it this way: Objects define your data, Classes act as the master blueprints, and this approach creates a modular code design.",
+            "slide_title": "THE OOP BLUEPRINT",
+            "bullet_points": [
+                "Objects define data",
+                "Classes act as blueprints",
+                "Modular code design"
+            ],
+            "mood": "Deep Space",
+            "graphic_type": "Particles",
+            "duration": 7
+        },
+        {
+            "text": "Protect your logic with security. Encapsulation hides internal complexity, Abstraction simplifies how we use functions, and together they provide enhanced security layers for your software.",
+            "slide_title": "DATA SHIELDING",
+            "bullet_points": [
+                "Encapsulation hides complexity",
+                "Abstraction simplifies usage",
+                "Enhanced security layers"
+            ],
+            "mood": "Modern Tech",
+            "graphic_type": "Grid",
+            "duration": 8
+        },
+        {
+            "text": "Scale your projects smarter. Inheritance allows you to reuse existing code effortlessly, while Polymorphism adapts behavior to different needs, ensuring flexible system growth.",
+            "slide_title": "SMART SCALING",
+            "bullet_points": [
+                "Inheritance reuses code",
+                "Polymorphism adapts behavior",
+                "Flexible system growth"
+            ],
+            "mood": "Ocean Blue",
+            "graphic_type": "Flowchart",
+            "duration": 8
+        },
+        {
+            "text": "The result is professional-grade software. OOP enables real-world modeling, delivers improved maintenance over time, and serves as the foundation for scalable architecture.",
+            "slide_title": "MASTERING LOGIC",
+            "bullet_points": [
+                "Real-world modeling",
+                "Improved maintenance",
+                "Scalable architecture"
+            ],
+            "mood": "Sunset Orange",
+            "graphic_type": "Graph",
+            "duration": 7
+        }
+    ]
+}

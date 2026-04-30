@@ -1,0 +1,60 @@
+{
+    "title": "Mastering the DevOps Cycle",
+    "scenes": [
+        {
+            "text": "The wall between development and operations has fallen. DevOps is the ultimate fusion of speed and stability!",
+            "slide_title": "THE SYNERGY",
+            "bullet_points": [
+                "Break Down Silos",
+                "Unify Workflow",
+                "Accelerate Delivery"
+            ],
+            "mood": "Modern Tech",
+            "duration": 6
+        },
+        {
+            "text": "At its heart lies the infinite loop. Automate every build, test, and deployment with surgical precision.",
+            "slide_title": "CONTINUOUS PIPELINE",
+            "bullet_points": [
+                "Automated Testing",
+                "Rapid Integration",
+                "Zero-Downtime Deploys"
+            ],
+            "mood": "Sunset Orange",
+            "duration": 6
+        },
+        {
+            "text": "Command your world with code. Infrastructure as Code lets you summon entire environments in seconds!",
+            "slide_title": "INFRASTRUCTURE CODE",
+            "bullet_points": [
+                "Scripted Environments",
+                "Scalable Growth",
+                "Version Control"
+            ],
+            "mood": "Deep Space",
+            "duration": 6
+        },
+        {
+            "text": "Never fly blind. Real-time monitoring detects errors before they strike, ensuring peak performance under pressure.",
+            "slide_title": "TOTAL VISIBILITY",
+            "bullet_points": [
+                "Real-time Metrics",
+                "Proactive Detection",
+                "System Reliability"
+            ],
+            "mood": "Ocean Blue",
+            "duration": 6
+        },
+        {
+            "text": "Master the cycle to deliver value faster than ever. This is the path of the modern high-velocity team.",
+            "slide_title": "ULTIMATE VELOCITY",
+            "bullet_points": [
+                "Enhanced Reliability",
+                "Customer Value",
+                "Rapid Innovation"
+            ],
+            "mood": "Nature Green",
+            "duration": 6
+        }
+    ]
+}

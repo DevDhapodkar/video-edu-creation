@@ -1,0 +1,77 @@
+{
+    "title": "The Science of Scares: Why Lonely Houses Terrify Us",
+    "description": "Discover the psychological and environmental factors that make an isolated home the perfect setting for horror. We break down the 'Lonely House' trope through motion graphics, exploring sensory deprivation, auditory hallucinations, and the primal fear of the unknown. #HorrorPsychology #HauntedHouse #MotionGraphics #Educational #Shorts",
+    "tags": [
+        "horror",
+        "psychology",
+        "haunted house",
+        "educational",
+        "motion graphics",
+        "scary stories",
+        "isolation",
+        "urban legends"
+    ],
+    "thumbnail_prompt": "A cinematic, hyper-realistic wide shot of a decrepit, lone Victorian mansion on a hill under a blood-red moon, heavy fog crawling on the ground, sharp silhouettes, 8k resolution, dramatic lighting.",
+    "scenes": [
+        {
+            "text": "Inside a lonely house, absolute silence isn't empty; it triggers intense sensory deprivation that quickly evolves into deep primal fear.",
+            "slide_title": "ISOLATION PROTOCOL",
+            "bullet_points": [
+                "Absolute Silence",
+                "Sensory Deprivation",
+                "Primal Fear"
+            ],
+            "mood": "Deep Space",
+            "graphic_type": "Particles",
+            "duration": 6
+        },
+        {
+            "text": "As the structure settles, creaking foundations often spark auditory hallucinations, which can manifest physically as the terrifying experience of sleep paralysis.",
+            "slide_title": "PSYCHIC DECAY",
+            "bullet_points": [
+                "Creaking Foundations",
+                "Auditory Hallucinations",
+                "Sleep Paralysis"
+            ],
+            "mood": "Ocean Blue",
+            "graphic_type": "Grid",
+            "duration": 6
+        },
+        {
+            "text": "Dark urban legends find a home within physical decay, creating a psychological trap where the victim feels there is absolutely no escape.",
+            "slide_title": "GEOGRAPHIC TERROR",
+            "bullet_points": [
+                "Urban Legends",
+                "Physical Decay",
+                "No Escape"
+            ],
+            "mood": "Sunset Orange",
+            "graphic_type": "Flowchart",
+            "duration": 6
+        },
+        {
+            "text": "The horror peaks with a sudden temperature drop and flickering peripheral movement, proving you are in the company of an unseen presence.",
+            "slide_title": "SHADOW MANIFESTATION",
+            "bullet_points": [
+                "Temperature Drop",
+                "Peripheral Movement",
+                "Unseen Presence"
+            ],
+            "mood": "Deep Space",
+            "graphic_type": "Particles",
+            "duration": 6
+        },
+        {
+            "text": "To survive, you must maintain rational thinking, maximize your light exposure, and prioritize an immediate departure from the isolation.",
+            "slide_title": "SURVIVAL LOGIC",
+            "bullet_points": [
+                "Rational Thinking",
+                "Light Exposure",
+                "Immediate Departure"
+            ],
+            "mood": "Modern Tech",
+            "graphic_type": "Graph",
+            "duration": 6
+        }
+    ]
+}

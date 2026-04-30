@@ -1,0 +1,53 @@
+{
+    "title": "Mastering DevOps Essentials",
+    "scenes": [
+        {
+            "text": "DevOps transforms culture through software collaboration, fostering shared ownership between teams to guarantee the rapid delivery of high-quality code.",
+            "slide_title": "DEVOPS CORE",
+            "bullet_points": [
+                "Software Collaboration",
+                "Shared Ownership",
+                "Rapid Delivery"
+            ],
+            "mood": "Modern Tech",
+            "graphic_type": "Flowchart",
+            "duration": 7
+        },
+        {
+            "text": "The engine is the pipeline: continuous integration merges code frequently, while automated testing and continuous deployment ship features to users instantly.",
+            "slide_title": "THE PIPELINE",
+            "bullet_points": [
+                "Continuous Integration",
+                "Automated Testing",
+                "Continuous Deployment"
+            ],
+            "mood": "Ocean Blue",
+            "graphic_type": "Grid",
+            "duration": 8
+        },
+        {
+            "text": "Manage scale by using version control for your infrastructure, building scalable environments with consistent configuration across every stage of development.",
+            "slide_title": "INFRASTRUCTURE AS CODE",
+            "bullet_points": [
+                "Version Control",
+                "Scalable Environments",
+                "Consistent Configuration"
+            ],
+            "mood": "Deep Space",
+            "graphic_type": "Particles",
+            "duration": 8
+        },
+        {
+            "text": "Finally, utilize real-time analytics and proactive alerts to identify issues early, ensuring a flawless and reliable user experience.",
+            "slide_title": "FEEDBACK LOOPS",
+            "bullet_points": [
+                "Real-time Analytics",
+                "Proactive Alerts",
+                "User Experience"
+            ],
+            "mood": "Sunset Orange",
+            "graphic_type": "Graph",
+            "duration": 7
+        }
+    ]
+}

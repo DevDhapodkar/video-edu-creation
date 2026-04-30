@@ -1,0 +1,53 @@
+{
+    "title": "Mastering DevOps Fundamentals",
+    "scenes": [
+        {
+            "text": "DevOps begins with shared responsibility, where cross-team collaboration works to actively break down traditional silos between development and operations.",
+            "slide_title": "UNIFIED CULTURE",
+            "bullet_points": [
+                "Shared Responsibility",
+                "Cross-team Collaboration",
+                "Breaking Silos"
+            ],
+            "mood": "Modern Tech",
+            "graphic_type": "Flowchart",
+            "duration": 7
+        },
+        {
+            "text": "We accelerate growth through automated testing and integrated workflows, allowing for the rapid deployment of high-quality code at scale.",
+            "slide_title": "CONTINUOUS DELIVERY",
+            "bullet_points": [
+                "Automated Testing",
+                "Integrated Workflows",
+                "Rapid Deployment"
+            ],
+            "mood": "Ocean Blue",
+            "graphic_type": "Grid",
+            "duration": 8
+        },
+        {
+            "text": "By implementing infrastructure as code and version control, teams maintain consistent environments that eliminate configuration errors across all platforms.",
+            "slide_title": "SCALABLE SYSTEMS",
+            "bullet_points": [
+                "Infrastructure as Code",
+                "Version Control",
+                "Consistent Environments"
+            ],
+            "mood": "Deep Space",
+            "graphic_type": "Particles",
+            "duration": 8
+        },
+        {
+            "text": "Finally, proactive monitoring enables data-driven decisions which fuel continuous improvement for a more resilient software delivery lifecycle.",
+            "slide_title": "OPTIMIZED PERFORMANCE",
+            "bullet_points": [
+                "Proactive Monitoring",
+                "Data-Driven Decisions",
+                "Continuous Improvement"
+            ],
+            "mood": "Sunset Orange",
+            "graphic_type": "Graph",
+            "duration": 7
+        }
+    ]
+}

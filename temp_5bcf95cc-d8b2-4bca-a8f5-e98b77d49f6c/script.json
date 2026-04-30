@@ -1,0 +1,65 @@
+{
+    "title": "Mastering DBMS Concepts",
+    "scenes": [
+        {
+            "text": "A Database Management System provides centralized control over your information, allowing for seamless multi-user access while maintaining ironclad data security.",
+            "slide_title": "DATABASE FOUNDATIONS",
+            "bullet_points": [
+                "Centralized Control",
+                "Multi-user Access",
+                "Data Security"
+            ],
+            "mood": "Modern Tech",
+            "graphic_type": "Grid",
+            "duration": 6
+        },
+        {
+            "text": "Data is organized into structured tables and rows, using unique primary keys for identification and foreign key links to connect related data sets.",
+            "slide_title": "RELATIONAL STRUCTURE",
+            "bullet_points": [
+                "Tables and Rows",
+                "Primary Keys",
+                "Foreign Key Links"
+            ],
+            "mood": "Ocean Blue",
+            "graphic_type": "Flowchart",
+            "duration": 6
+        },
+        {
+            "text": "Integrity is guaranteed through Atomicity for complete transactions, Consistency across the database, and strict Isolation to prevent data conflicts.",
+            "slide_title": "ACID PROPERTIES",
+            "bullet_points": [
+                "Atomicity",
+                "Consistency",
+                "Isolation"
+            ],
+            "mood": "Deep Space",
+            "graphic_type": "Particles",
+            "duration": 6
+        },
+        {
+            "text": "Maximize performance using SQL Queries, leveraging Indexing for rapid searches and Query Optimization for the fastest possible data retrieval.",
+            "slide_title": "QUERY PERFORMANCE",
+            "bullet_points": [
+                "SQL Queries",
+                "Indexing Speed",
+                "Query Optimization"
+            ],
+            "mood": "Sunset Orange",
+            "graphic_type": "Graph",
+            "duration": 6
+        },
+        {
+            "text": "The result is reduced redundancy, full data independence between apps and storage, and easy maintenance for long-term scalability.",
+            "slide_title": "CORE BENEFITS",
+            "bullet_points": [
+                "Reduced Redundancy",
+                "Data Independence",
+                "Easy Maintenance"
+            ],
+            "mood": "Nature Green",
+            "graphic_type": "Grid",
+            "duration": 6
+        }
+    ]
+}

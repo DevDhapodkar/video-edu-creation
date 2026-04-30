@@ -1,0 +1,49 @@
+{
+    "title": "Unlocking the DBMS: The Digital Architect",
+    "scenes": [
+        {
+            "text": "Ever wondered how apps handle massive power? Enter the DBMS: the ultimate digital architect for your data universe!",
+            "slide_title": "THE ARCHITECT",
+            "bullet_points": [
+                "Centralized Data Control",
+                "Structured Information Storage",
+                "Scalable System Design"
+            ],
+            "mood": "Modern Tech",
+            "duration": 7
+        },
+        {
+            "text": "Think of it as a high-tech bridge, translating complex code into seamless experiences between users and databases.",
+            "slide_title": "DATA BRIDGE",
+            "bullet_points": [
+                "Seamless User Interface",
+                "Lightning-Fast Retrieval",
+                "Sophisticated Query Logic"
+            ],
+            "mood": "Deep Space",
+            "duration": 8
+        },
+        {
+            "text": "It guards your information like an unbreakable fortress, ensuring every byte is secure, consistent, and protected.",
+            "slide_title": "ABSOLUTE DEFENSE",
+            "bullet_points": [
+                "Multi-User Security",
+                "Automatic Data Recovery",
+                "Guaranteed Integrity"
+            ],
+            "mood": "Ocean Blue",
+            "duration": 8
+        },
+        {
+            "text": "From SQL to NoSQL, master the system that powers the modern world. Command your digital empire today!",
+            "slide_title": "MASTER CONTROL",
+            "bullet_points": [
+                "High-Speed Performance",
+                "Universal Connectivity",
+                "Future-Proof Scaling"
+            ],
+            "mood": "Sunset Orange",
+            "duration": 7
+        }
+    ]
+}

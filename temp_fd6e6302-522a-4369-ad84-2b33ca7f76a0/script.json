@@ -1,0 +1,65 @@
+{
+    "title": "DBMS Pillars in 30 Seconds",
+    "scenes": [
+        {
+            "text": "First pillar: Data Integrity keeps every record accurate and consistent. Second: Concurrency Control guarantees multiple users can work at once without clashes. Third: Security protects that data from unauthorized access.",
+            "slide_title": "FOUNDATIONS OF DBMS",
+            "bullet_points": [
+                "Data Integrity",
+                "Concurrency Control",
+                "Security"
+            ],
+            "mood": "Modern Tech",
+            "graphic_type": "Graph",
+            "duration": 6
+        },
+        {
+            "text": "Now, look at the Storage Engine: it writes data to disk in a compressed format. The Query Processor interprets SQL and retrieves records fast. Finally, the Transaction Manager guarantees each operation is all\u2011or\u2011nothing.",
+            "slide_title": "PRIMARY SOLIDARITY",
+            "bullet_points": [
+                "Storage Engine",
+                "Query Processor",
+                "Transaction Manager"
+            ],
+            "mood": "Ocean Blue",
+            "graphic_type": "Flowchart",
+            "duration": 6
+        },
+        {
+            "text": "Admin IOPS: Backup & Recovery shelters data from loss. Monitoring & Tuning keeps performance on track. Resource Allocation makes sure CPU and memory are used efficiently.",
+            "slide_title": "ADMIN IOPS",
+            "bullet_points": [
+                "Backup & Recovery",
+                "Monitoring & Tuning",
+                "Resource Allocation"
+            ],
+            "mood": "Nature Green",
+            "graphic_type": "Grid",
+            "duration": 6
+        },
+        {
+            "text": "Disaster Cover: Replication creates copies for high availability. Failover transparently switches to a standby. Disaster Recovery restores critical data after a catastrophe.",
+            "slide_title": "DISASTER COVER",
+            "bullet_points": [
+                "Replication",
+                "Failover",
+                "Disaster Recovery"
+            ],
+            "mood": "Sunset Orange",
+            "graphic_type": "Particles",
+            "duration": 6
+        },
+        {
+            "text": "Finally, Future\u2011Proof Upgrades let you integrate new technologies without rewiring. Vendor Neutrality keeps you free from lock\u2011in. Compliance ensures your DBMS meets all regulatory standards.",
+            "slide_title": "CLOSURE GUIDE",
+            "bullet_points": [
+                "Future\u2011Proof Upgrades",
+                "Vendor Neutrality",
+                "Compliance"
+            ],
+            "mood": "Deep Space",
+            "graphic_type": "Graph",
+            "duration": 6
+        }
+    ]
+}

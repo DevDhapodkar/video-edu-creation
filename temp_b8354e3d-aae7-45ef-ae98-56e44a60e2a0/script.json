@@ -1,0 +1,49 @@
+{
+    "title": "The Wonders of Quantum Computing",
+    "scenes": [
+        {
+            "text": "Imagine a computer so powerful it solves problems in seconds that would take today's supercomputers thousands of years to crack.",
+            "slide_title": "Quantum Revolution",
+            "bullet_points": [
+                "Beyond Classical Limits",
+                "Next-Gen Processing",
+                "Instant Problem Solving"
+            ],
+            "mood": "Modern Tech",
+            "duration": 6
+        },
+        {
+            "text": "Unlike classical bits that are strictly zero or one, quantum bits\u2014or qubits\u2014can exist in both states simultaneously through superposition.",
+            "slide_title": "Power of Qubits",
+            "bullet_points": [
+                "Superposition State",
+                "Dual-State Logic",
+                "Exponential Growth"
+            ],
+            "mood": "Deep Space",
+            "duration": 8
+        },
+        {
+            "text": "Through a phenomenon called entanglement, qubits link together, performing billions of complex calculations at once using pure probability.",
+            "slide_title": "Massive Parallelism",
+            "bullet_points": [
+                "Linked Quantum States",
+                "Simultaneous Calculations",
+                "Probability Engines"
+            ],
+            "mood": "Ocean Blue",
+            "duration": 8
+        },
+        {
+            "text": "From discovering life-saving drugs to revolutionizing artificial intelligence, quantum computing is the ultimate key to unlocking our future.",
+            "slide_title": "Unlocking Tomorrow",
+            "bullet_points": [
+                "Medical Breakthroughs",
+                "Advanced AI",
+                "Future of Tech"
+            ],
+            "mood": "Modern Tech",
+            "duration": 8
+        }
+    ]
+}

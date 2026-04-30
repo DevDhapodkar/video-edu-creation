@@ -1,0 +1,49 @@
+{
+    "title": "Mastering OOPs Concepts",
+    "scenes": [
+        {
+            "text": "Object-Oriented Programming, or OOPs, is a powerful paradigm that organizes software design around data, or objects, rather than just functions and logic.",
+            "slide_title": "OOPs Fundamentals",
+            "bullet_points": [
+                "Data-Centric Design",
+                "Object-Based Logic",
+                "Modular Structure"
+            ],
+            "mood": "Modern Tech",
+            "duration": 7
+        },
+        {
+            "text": "Encapsulation keeps your data safe by grouping it into private units, while Abstraction simplifies complexity by hiding the unnecessary background details.",
+            "slide_title": "Security & Simplicity",
+            "bullet_points": [
+                "Data Bundling",
+                "Hidden Complexity",
+                "Simplified Interfaces"
+            ],
+            "mood": "Ocean Blue",
+            "duration": 8
+        },
+        {
+            "text": "Inheritance allows new classes to reuse existing code efficiently, and Polymorphism lets objects take on multiple forms for ultimate code flexibility.",
+            "slide_title": "Reusability & Flexibility",
+            "bullet_points": [
+                "Code Inheritance",
+                "Dynamic Behavior",
+                "Flexible Structures"
+            ],
+            "mood": "Deep Space",
+            "duration": 8
+        },
+        {
+            "text": "By mastering these four pillars, you can build scalable, efficient, and maintainable software that is ready for any real-world technical challenge.",
+            "slide_title": "Mastering Software",
+            "bullet_points": [
+                "Scalable Systems",
+                "Efficient Coding",
+                "Future-Ready Apps"
+            ],
+            "mood": "Sunset Orange",
+            "duration": 7
+        }
+    ]
+}

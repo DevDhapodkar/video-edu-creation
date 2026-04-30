@@ -1,0 +1,60 @@
+{
+    "title": "Mastering OOP Concepts",
+    "scenes": [
+        {
+            "text": "Welcome to the world of Object-Oriented Programming! OOP is a paradigm that organizes software design around data, or objects, rather than just functions and logic.",
+            "slide_title": "OOP FUNDAMENTALS",
+            "bullet_points": [
+                "Data-Centric Design",
+                "Modular Structure",
+                "Improved Reusability"
+            ],
+            "mood": "Modern Tech",
+            "duration": 6
+        },
+        {
+            "text": "Think of a Class as a blueprint, like a car design. An Object is the actual car built from that blueprint, holding its own unique data and state.",
+            "slide_title": "CLASSES & OBJECTS",
+            "bullet_points": [
+                "Blueprint vs. Instance",
+                "Defined Attributes",
+                "Functional Methods"
+            ],
+            "mood": "Ocean Blue",
+            "duration": 6
+        },
+        {
+            "text": "Encapsulation bundles data and methods together to keep them safe, while Abstraction hides complex internal details, showing only what is necessary.",
+            "slide_title": "DATA PROTECTION",
+            "bullet_points": [
+                "Secure Encapsulation",
+                "Simplified Interfaces",
+                "Reduced Complexity"
+            ],
+            "mood": "Deep Space",
+            "duration": 6
+        },
+        {
+            "text": "Inheritance lets new classes adopt traits from existing ones. Polymorphism allows these objects to take on multiple forms using the same interface.",
+            "slide_title": "CODE FLEXIBILITY",
+            "bullet_points": [
+                "Hierarchical Reuse",
+                "Dynamic Behavior",
+                "Extensible Systems"
+            ],
+            "mood": "Nature Green",
+            "duration": 6
+        },
+        {
+            "text": "By mastering these core pillars, you can build scalable, maintainable, and highly efficient software. Start your OOP journey and transform your code today!",
+            "slide_title": "EFFICIENT DEVELOPMENT",
+            "bullet_points": [
+                "Scalable Solutions",
+                "Clean Architecture",
+                "Future-Proof Logic"
+            ],
+            "mood": "Sunset Orange",
+            "duration": 6
+        }
+    ]
+}

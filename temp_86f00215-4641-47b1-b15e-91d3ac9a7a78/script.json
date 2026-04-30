@@ -1,0 +1,65 @@
+{
+    "title": "Unlocking DBMS Essentials",
+    "scenes": [
+        {
+            "text": "A Database Management System acts as a layer of centralized control, providing systematic data organization through specialized management software to keep information accessible.",
+            "slide_title": "DATABASE SYSTEMS",
+            "bullet_points": [
+                "Centralized Control",
+                "Data Organization",
+                "Management Software"
+            ],
+            "mood": "Modern Tech",
+            "graphic_type": "Grid",
+            "duration": 6
+        },
+        {
+            "text": "The architecture is built on data schemas to define structure, query languages like SQL for retrieval, and robust storage engines that handle physical data placement.",
+            "slide_title": "SYSTEM ARCHITECTURE",
+            "bullet_points": [
+                "Data Schemas",
+                "Query Language",
+                "Storage Engines"
+            ],
+            "mood": "Deep Space",
+            "graphic_type": "Flowchart",
+            "duration": 6
+        },
+        {
+            "text": "Reliability is guaranteed by ACID properties, which facilitate strict consistency checks and automated transaction management to ensure every update is recorded accurately.",
+            "slide_title": "DATA RELIABILITY",
+            "bullet_points": [
+                "ACID Properties",
+                "Consistency Checks",
+                "Transaction Management"
+            ],
+            "mood": "Ocean Blue",
+            "graphic_type": "Particles",
+            "duration": 6
+        },
+        {
+            "text": "For protection, the system manages multi-user access through role-based permissions, while securing sensitive records with modern encryption standards.",
+            "slide_title": "ACCESS & SECURITY",
+            "bullet_points": [
+                "Multi-user Access",
+                "Role-based Permissions",
+                "Encryption Standards"
+            ],
+            "mood": "Modern Tech",
+            "graphic_type": "Grid",
+            "duration": 6
+        },
+        {
+            "text": "Ultimately, a DBMS ensures zero redundancy and effortless scalability, allowing for lightning-fast real-time retrieval of your most critical business insights.",
+            "slide_title": "THE CORE VALUE",
+            "bullet_points": [
+                "Zero Redundancy",
+                "Scalability",
+                "Real-time Retrieval"
+            ],
+            "mood": "Sunset Orange",
+            "graphic_type": "Graph",
+            "duration": 6
+        }
+    ]
+}

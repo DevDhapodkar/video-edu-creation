@@ -20,30 +20,40 @@ class ScriptEngine:
                 print(f"Trying model: {model_name}")
                 model = genai.GenerativeModel(model_name)
                 prompt = f"""
-                Create a high-end educational infographic video script about "{topic}".
+                Create a high-impact educational motion graphics script about "{topic}".
                 Duration: {duration} seconds.
                 Orientation: {orientation}.
                 
-                For each scene, provide:
-                1. Narrator Text
-                2. Slide Title (short, punchy)
-                3. 3-4 Key Bullet Points
-                4. Background Mood (e.g., 'Deep Space', 'Ocean Blue', 'Modern Tech')
+                CRITICAL INSTRUCTION: The 'Narrator Text' MUST explicitly mention and explain the 'Bullet Points'. 
+                The narration should be perfectly synced with what is shown visually.
                 
-                Output the script in the following JSON format ONLY:
+                For each scene, you MUST provide:
+                1. Narrator Text: A short, punchy script that EXPLAINS the 3 bullet points.
+                2. Slide Title: A 2-3 word high-impact title (all caps).
+                3. Bullet Points: Exactly 3 high-value points.
+                4. Mood: One of 'Deep Space', 'Ocean Blue', 'Modern Tech', 'Nature Green', 'Sunset Orange'.
+                5. Graphic Type: One of 'Flowchart', 'Grid', 'Particles', 'Graph'.
+                
+                Output the script in the following JSON format ONLY. 
+                YOU MUST INCLUDE THE YOUTUBE METADATA FIELDS (title, description, tags, thumbnail_prompt) AT THE TOP LEVEL.
+                
                 {{
-                    "title": "Video Title",
+                    "title": "A catchy, viral-style video title",
+                    "description": "A detailed, SEO-optimized YouTube description with keywords",
+                    "tags": ["keyword1", "keyword2", "keyword3", "educational", "motion graphics"],
+                    "thumbnail_prompt": "A cinematic, hyper-realistic photography prompt for a high-impact YouTube thumbnail background",
                     "scenes": [
                         {{
-                            "text": "Narrator speech text",
+                            "text": "The narrator explains point A, B, and C here...",
                             "slide_title": "TITLE HERE",
-                            "bullet_points": ["Point 1", "Point 2", "Point 3"],
-                            "mood": "Deep Space",
-                            "duration": 5
+                            "bullet_points": ["Point A", "Point B", "Point C"],
+                            "mood": "Modern Tech",
+                            "graphic_type": "Flowchart",
+                            "duration": 6
                         }}
                     ]
                 }}
-                Ensure the sum of scene durations matches roughly {duration} seconds.
+                Ensure the total duration is roughly {duration} seconds.
                 """
                 
                 response = model.generate_content(prompt)

@@ -1,0 +1,53 @@
+{
+    "title": "Mastering DevOps Concepts",
+    "scenes": [
+        {
+            "text": "DevOps bridges the gap between teams with a Development-Ops Union, enabling Rapid Delivery through the power of Shared Responsibility.",
+            "slide_title": "BREAKING SILOS",
+            "bullet_points": [
+                "Development-Ops Union",
+                "Rapid Delivery",
+                "Shared Responsibility"
+            ],
+            "mood": "Modern Tech",
+            "graphic_type": "Flowchart",
+            "duration": 7
+        },
+        {
+            "text": "At its core is Continuous Integration to merge code daily, Automated Testing for quality, and Continuous Deployment for instant updates.",
+            "slide_title": "THE PIPELINE",
+            "bullet_points": [
+                "Continuous Integration",
+                "Automated Testing",
+                "Continuous Deployment"
+            ],
+            "mood": "Deep Space",
+            "graphic_type": "Grid",
+            "duration": 8
+        },
+        {
+            "text": "Manage your scale using Infrastructure as Code, keep eyes on performance with Real-time Monitoring, and evolve using constant Feedback Loops.",
+            "slide_title": "SYSTEM RELIABILITY",
+            "bullet_points": [
+                "Infrastructure as Code",
+                "Real-time Monitoring",
+                "Feedback Loops"
+            ],
+            "mood": "Ocean Blue",
+            "graphic_type": "Graph",
+            "duration": 8
+        },
+        {
+            "text": "The result? Scalable Systems with Improved Security, allowing your business to launch High Frequency Updates effortlessly.",
+            "slide_title": "MAXIMUM EFFICIENCY",
+            "bullet_points": [
+                "Scalable Systems",
+                "Improved Security",
+                "High Frequency Updates"
+            ],
+            "mood": "Sunset Orange",
+            "graphic_type": "Particles",
+            "duration": 7
+        }
+    ]
+}

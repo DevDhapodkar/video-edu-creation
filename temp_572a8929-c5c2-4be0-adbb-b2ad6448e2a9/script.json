@@ -1,0 +1,64 @@
+{
+    "title": "Master Python Core Concepts in 30 Seconds",
+    "description": "Unlock the power of Python programming! In this high-impact motion graphics video, we break down the fundamental core concepts of Python, from its readable syntax to its massive global ecosystem. Perfect for beginners and developers looking for a quick refresher. Keywords: Python Programming, Coding Basics, Learn Python, Software Development, Data Science.",
+    "tags": [
+        "Python",
+        "Coding",
+        "Programming Basics",
+        "Educational",
+        "Motion Graphics",
+        "Tech Trends",
+        "Software Engineering"
+    ],
+    "thumbnail_prompt": "A hyper-realistic cinematic shot of a glowing neon Python logo floating in a dark, high-tech digital server room with bokeh lights and deep blue and purple color grading.",
+    "scenes": [
+        {
+            "text": "Python's power starts with readable syntax, utilizing simple clean code and strict indentation rules to create a beautiful, minimalist structure.",
+            "slide_title": "READABLE SYNTAX",
+            "bullet_points": [
+                "Simple clean code",
+                "Indentation rules",
+                "Minimalist structure"
+            ],
+            "mood": "Modern Tech",
+            "graphic_type": "Grid",
+            "duration": 7
+        },
+        {
+            "text": "It features dynamic typing for flexible variable assignment, supported by robust built-in data structures and automated memory management.",
+            "slide_title": "DYNAMIC TYPING",
+            "bullet_points": [
+                "Flexible variable assignment",
+                "Built-in data structures",
+                "Automated memory management"
+            ],
+            "mood": "Ocean Blue",
+            "graphic_type": "Flowchart",
+            "duration": 8
+        },
+        {
+            "text": "Master modular design by organizing reusable function blocks and importing standard library modules through an easy, intuitive system.",
+            "slide_title": "MODULAR DESIGN",
+            "bullet_points": [
+                "Reusable function blocks",
+                "Standard library modules",
+                "Easy import system"
+            ],
+            "mood": "Deep Space",
+            "graphic_type": "Particles",
+            "duration": 8
+        },
+        {
+            "text": "Leverage a global ecosystem with a massive package library and a massive open-source community driving AI and data integration.",
+            "slide_title": "GLOBAL ECOSYSTEM",
+            "bullet_points": [
+                "Massive package library",
+                "Open-source community",
+                "AI and Data integration"
+            ],
+            "mood": "Sunset Orange",
+            "graphic_type": "Graph",
+            "duration": 7
+        }
+    ]
+}

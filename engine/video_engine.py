@@ -1,12 +1,14 @@
 from moviepy import (
-    ImageClip, AudioFileClip, VideoFileClip, TextClip, CompositeVideoClip, concatenate_videoclips, ColorClip
+    ImageClip, AudioFileClip, VideoFileClip, TextClip, CompositeVideoClip, concatenate_videoclips, ColorClip, vfx, VideoClip
 )
 import os
+from engine.canvas_engine import CanvasEngine
 
 class VideoEngine:
     def __init__(self, width=1080, height=1920):
         self.width = width
         self.height = height
+        self.canvas = CanvasEngine(width, height)
 
     def create_subtitle_clip(self, text, duration):
         from PIL import Image, ImageDraw, ImageFont
@@ -69,33 +71,63 @@ class VideoEngine:
         subtitle_img = np.array(img)
         return ImageClip(subtitle_img).with_duration(duration).with_position(('center', self.height * 0.78))
 
-    def create_scene(self, image_path, audio_path, subtitle_text):
+    def create_scene(self, scene_data, audio_path):
+        print(f"  [VideoEngine] Loading audio: {os.path.basename(audio_path)}")
         audio = AudioFileClip(audio_path)
         duration = audio.duration
         
-        # Image with Ken Burns (slow zoom)
-        image = ImageClip(image_path).with_duration(duration)
-        
-        # Ken Burns zoom - slower for vector art to maintain clarity
-        image = image.resized(height=self.height * 1.15).with_position('center')
-        def zoom(t):
-            return 1 + 0.1 * (t / duration)
-        image = image.resized(zoom)
-
-        # Subtitle using PIL fallback
-        subtitle = self.create_subtitle_clip(subtitle_text, duration)
-
-        return CompositeVideoClip([image, subtitle], size=(self.width, self.height)).with_audio(audio)
+        # Procedural Frame-by-Frame Animation
+        def make_frame(t):
+            return self.canvas.get_frame(t, scene_data, duration)
+            
+        scene = VideoClip(make_frame, duration=duration).with_audio(audio)
+        print(f"  [VideoEngine] Rendering procedural scene ({duration:.2f}s)")
+        return scene
 
     def assemble_video(self, scenes, output_path):
-        clips = []
-        for scene in scenes:
-            clips.append(scene)
-        
-        final_video = concatenate_videoclips(clips, method="compose")
-        # Use more threads for rendering (matching common CPU counts)
-        final_video.write_videofile(output_path, fps=24, codec="libx264", audio_codec="aac", threads=8)
-        return output_path
+        final_video = None
+        try:
+            print(f"[VideoEngine] Concatenating {len(scenes)} scenes with transitions...")
+            # Add crossfade between scenes
+            padding = 0.5
+            video_clips = []
+            for i, clip in enumerate(scenes):
+                if i > 0:
+                    clip = clip.with_start(video_clips[-1].end - padding).with_effects([vfx.CrossFadeIn(padding)])
+                video_clips.append(clip)
+            
+            final_video = CompositeVideoClip(video_clips)
+            
+            print(f"[VideoEngine] Rendering high-quality video to {output_path}...")
+            # Use yuv420p pixel format for maximum compatibility with QuickTime/Mac
+            final_video.write_videofile(
+                output_path, 
+                fps=24, 
+                codec="libx264", 
+                audio_codec="aac", 
+                temp_audiofile="temp-audio.m4a",
+                remove_temp=True,
+                threads=8,
+                bitrate="5000k",
+                preset="medium",
+                ffmpeg_params=["-pix_fmt", "yuv420p"]
+            )
+            return output_path
+        except Exception as e:
+            print(f"[VideoEngine] Error during assembly: {e}")
+            raise e
+        finally:
+            print("[VideoEngine] Cleaning up MoviePy resources...")
+            if final_video:
+                try:
+                    final_video.close()
+                except:
+                    pass
+            for scene in scenes:
+                try:
+                    scene.close()
+                except:
+                    pass
 
 if __name__ == "__main__":
     pass

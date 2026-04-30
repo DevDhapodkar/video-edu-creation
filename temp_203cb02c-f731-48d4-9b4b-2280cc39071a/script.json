@@ -1,0 +1,60 @@
+{
+    "title": "DevOps Unleashed: The Future of Tech",
+    "scenes": [
+        {
+            "text": "Software development was once a battlefield of isolated silos. Then, a new power emerged: DevOps.",
+            "slide_title": "THE EVOLUTION",
+            "bullet_points": [
+                "Breaking Silos",
+                "Unified Culture",
+                "Shared Success"
+            ],
+            "mood": "Modern Tech",
+            "duration": 6
+        },
+        {
+            "text": "It is the ultimate fusion of Developers and Operations, working together as one synchronized, unstoppable unit.",
+            "slide_title": "SEAMLESS FUSION",
+            "bullet_points": [
+                "Dev + Ops",
+                "Agile Mindset",
+                "Constant Sync"
+            ],
+            "mood": "Ocean Blue",
+            "duration": 6
+        },
+        {
+            "text": "Automate everything! From the first code commit to global deployment, the digital pipeline never sleeps.",
+            "slide_title": "THE PIPELINE",
+            "bullet_points": [
+                "Auto-Testing",
+                "CI/CD Flow",
+                "Rapid Shipping"
+            ],
+            "mood": "Sunset Orange",
+            "duration": 6
+        },
+        {
+            "text": "Experience lightning-fast releases and unbreakable stability. In this new era, quality is never a trade-off.",
+            "slide_title": "UNSTOPPABLE SPEED",
+            "bullet_points": [
+                "Higher Quality",
+                "Faster Delivery",
+                "System Resilience"
+            ],
+            "mood": "Deep Space",
+            "duration": 6
+        },
+        {
+            "text": "Master the cycle. Bridge the gap. Transform your software journey and lead the tech revolution.",
+            "slide_title": "MASTER DEVOPS",
+            "bullet_points": [
+                "Scale Faster",
+                "Build Smarter",
+                "Lead Innovation"
+            ],
+            "mood": "Nature Green",
+            "duration": 6
+        }
+    ]
+}

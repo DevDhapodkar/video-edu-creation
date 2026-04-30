@@ -1,0 +1,66 @@
+{
+    "title": "Master OOPs Concepts in 30 Seconds: The Ultimate Guide",
+    "description": "Unlock the power of Object-Oriented Programming (OOPs) in this high-impact motion graphics breakdown. We cover Classes, Objects, Encapsulation, Abstraction, Inheritance, and Polymorphism to help you build scalable and efficient software. Perfect for computer science students and software developers looking for a quick refresh on coding fundamentals. #OOPs #Programming #SoftwareEngineering #CodingTutorial #TechEducation",
+    "tags": [
+        "OOPs concepts",
+        "Object Oriented Programming",
+        "Java",
+        "Python",
+        "C++",
+        "coding for beginners",
+        "software architecture",
+        "educational",
+        "motion graphics"
+    ],
+    "thumbnail_prompt": "A cinematic, hyper-realistic shot of a glowing 3D translucent glass cube representing 'Data', surrounded by floating holographic code strings and flowing digital particles, vibrant cyan and deep indigo lighting, 8k resolution, shot on macro lens.",
+    "scenes": [
+        {
+            "text": "Object-Oriented Programming begins with classes as Blueprints that define structure, which then create Objects as live instances to perform accurate Real-world modeling.",
+            "slide_title": "THE CORE BLUEPRINT",
+            "bullet_points": [
+                "Blueprints define structure",
+                "Objects are instances",
+                "Real-world modeling"
+            ],
+            "mood": "Modern Tech",
+            "graphic_type": "Grid",
+            "duration": 7
+        },
+        {
+            "text": "To protect your logic, Encapsulation bundles data securely, while Abstraction hides complexity from the user to ensure streamlined and Secure code access.",
+            "slide_title": "DATA SHIELDING",
+            "bullet_points": [
+                "Encapsulation bundles data",
+                "Abstraction hides complexity",
+                "Secure code access"
+            ],
+            "mood": "Ocean Blue",
+            "graphic_type": "Flowchart",
+            "duration": 8
+        },
+        {
+            "text": "Scale your projects as Inheritance reuses logic across classes, and Polymorphism enables flexibility by allowing one interface to trigger many different behaviors.",
+            "slide_title": "DYNAMIC EVOLUTION",
+            "bullet_points": [
+                "Inheritance reuses logic",
+                "Polymorphism enables flexibility",
+                "Different form behaviors"
+            ],
+            "mood": "Deep Space",
+            "graphic_type": "Particles",
+            "duration": 8
+        },
+        {
+            "text": "Mastering these concepts results in Reusable components and Scalable architecture, paving the way for significantly Faster development in any modern language.",
+            "slide_title": "MASTER SOFTWARE",
+            "bullet_points": [
+                "Reusable components",
+                "Scalable architecture",
+                "Faster development"
+            ],
+            "mood": "Modern Tech",
+            "graphic_type": "Graph",
+            "duration": 7
+        }
+    ]
+}
